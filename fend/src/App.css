@@ -1,0 +1,176 @@
+*{
+  padding: 0;
+  margin: 0;
+  outline: none;
+}
+
+/* body {
+  background-color: #121212;
+  color: #f5f5f5;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+} */
+ nav {
+  background: #0078d4;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 10px rgba(10, 3, 44, 0.4);
+  border-radius: 40px;
+}
+
+nav a {
+  position: relative;
+  color: #f8f9fa;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease-in-out, transform 0.2s;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  left: 50%;
+  bottom: -5px;
+  background: linear-gradient(90deg, #00bcd4, #25baab);
+  transition: all 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+nav a:hover {
+  color: #c4842a;
+  transform: scale(1.1);
+}
+
+nav a:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+nav a.active {
+  color: #00e5ff;
+}
+
+nav a.active::after {
+  width: 100%;
+  left: 0;
+  background: linear-gradient(90deg, #00e5ff, #00c853);
+}
+
+
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background-color: #4fa9cd;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: center;
+}
+
+th {
+  background-color: #0078d4;
+  color: white;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+/* tr:nth-child(even) {
+  background-color: #c242af;
+} */
+
+tr:hover {
+  background-color: #dc933f;
+  transform: scale(1.01);
+  transition: 0.3s ease;
+}
+
+td {
+  font-size: 1rem;
+}
+
+
+
+/* Container of the whole form */
+.formcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Inner form box */
+.form {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+}
+
+/* Message display (success or error) */
+.msg {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: red;
+  font-weight: 600;
+}
+
+/* Input fields */
+input[type="text"], input[type="password"],input[type="date"],input[type="file"]{
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #74ebd5;
+  box-shadow: 0 0 5px rgba(116, 235, 213, 0.5);
+}
+
+/* Button styling */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00f2fe, #4facfe);
+  transform: scale(1.02);
+ } 
